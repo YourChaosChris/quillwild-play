@@ -1,0 +1,391 @@
+Quillwild
+Copyright (c) 2026 Christopher Mueller. All rights reserved.
+
+Third-party files shipped with the game
+=======================================
+
+1. Literata (assets/fonts/literata-regular.woff, literata-bold.woff)
+   Copyright 2017 The Literata Project Authors
+   (https://github.com/googlefonts/literata)
+   License: SIL Open Font License 1.1 - assets/fonts/OFL-Literata.txt
+   Changes: static instances (opsz 12, wght 400 and 700) made from the
+   variable font, subset to Latin characters, converted to WOFF.
+   Source: https://github.com/google/fonts/tree/main/ofl/literata
+
+2. IM Fell English (assets/fonts/imfell-regular.woff)
+   Copyright (c) 2010, Igino Marini (mail@iginomarini.com)
+   License: SIL Open Font License 1.1 - assets/fonts/OFL-IMFellEnglish.txt
+   Changes: subset to Latin characters, converted to WOFF.
+   Source: https://github.com/google/fonts/tree/main/ofl/imfellenglish
+   The letters of the "Quillwild" lettering in the logo files
+   (assets/logo/*.svg) are outlines of this font. Everything else in the
+   logos (quill, trees, mountains, vines, seal) is drawn by the project.
+
+3. QR Code generator library (Project Nayuki)
+   Copyright (c) Project Nayuki. (MIT License)
+   License: MIT - assets/licenses/MIT-qrcodegen.txt
+   Changes: rewritten in ES5, reduced to alphanumeric mode, level M,
+   versions 1 to 10; used in core/qr.js (Reed-Solomon, function patterns,
+   format bits and module placement follow the library).
+   Source: https://github.com/nayuki/QR-Code-generator
+   (typescript-javascript/qrcodegen.ts),
+   https://www.nayuki.io/page/qr-code-generator-library
+
+4. QuickJS-ng (only in the Apple Watch app, not in the web version)
+   Copyright (c) 2017-2026 Fabrice Bellard
+   Copyright (c) 2017-2024 Charlie Gordon
+   Copyright (c) 2023-2026 Ben Noordhuis
+   Copyright (c) 2023-2026 Saúl Ibarra Corretgé
+   License: MIT - QuickJS-LICENSE.txt in the watch app
+   Version: 0.18 (development snapshot of the engine files only); the
+   project adds its own bridge (qwjs.c, qwjs.h).
+   Source: https://github.com/quickjs-ng/quickjs
+
+5. Book drawings of about 1900 (public domain)
+   All pictures in assets/bild/ are cut out of the sheets below. The artists
+   died more than 70 years ago and the books appeared before 1931, so the
+   drawings are in the public domain in the EU and in the USA. No text, name
+   or title of the books is used in the game. Changes: paper tone and specks
+   removed, cut out, scaled, reduced to black (tools/bilder.py); no picture
+   AI. Files: assets/bild/g/ (phones), assets/bild/s/ (e-readers).
+
+   Arthur Rackham (1867-1939), Aesop's Fables, translated by V. S. Vernon Jones, 1912 (Heinemann, London)
+   - sheet 128
+     https://www.gutenberg.org/ebooks/11339
+     files: bergziege
+
+   Howard Pyle (1853-1911), The Wonder Clock, 1888 (Harper, New York)
+   - sheet i_021
+     https://www.gutenberg.org/ebooks/63383
+     files: k_nebel
+   - sheet i_085
+     https://www.gutenberg.org/ebooks/63383
+     files: maulwurf
+   - sheet i_303
+     https://www.gutenberg.org/ebooks/63383
+     files: k_netz
+   - sheet i_309
+     https://www.gutenberg.org/ebooks/63383
+     files: k_kiesel
+
+   John Dickson Batten (1860-1932), Europa's Fairy Book, ed. Joseph Jacobs, 1916 (Putnam, New York and London)
+   - sheet image_001
+     https://www.gutenberg.org/ebooks/26019
+     files: kopf_lied
+   - sheet image_008
+     https://www.gutenberg.org/ebooks/26019
+     files: k_wasser
+   - sheet image_013
+     https://www.gutenberg.org/ebooks/26019
+     files: k_mond, nacht
+   - sheet image_018
+     https://www.gutenberg.org/ebooks/26019
+     files: kroete
+   - sheet image_022
+     https://www.gutenberg.org/ebooks/26019
+     files: k_katze, k_loeffel
+   - sheet image_024
+     https://www.gutenberg.org/ebooks/26019
+     files: katzenbett
+   - sheet image_032
+     https://www.gutenberg.org/ebooks/26019
+     files: k_kraut, kopf_beet
+   - sheet image_035
+     https://www.gutenberg.org/ebooks/26019
+     files: schatz
+   - sheet image_036
+     https://www.gutenberg.org/ebooks/26019
+     files: kopf_holz
+   - sheet image_037
+     https://www.gutenberg.org/ebooks/26019
+     files: riese
+
+   John Dickson Batten (1860-1932), More Celtic Fairy Tales, ed. Joseph Jacobs, 1895 (Putnam, New York; first edition Nutt, London 1894)
+   - sheet ii125
+     https://www.gutenberg.org/ebooks/34453
+     files: fuchs
+   - sheet ii127
+     https://www.gutenberg.org/ebooks/34453
+     files: k_glut
+   - sheet ii156
+     https://www.gutenberg.org/ebooks/34453
+     files: reigen
+   - sheet ii218
+     https://www.gutenberg.org/ebooks/34453
+     files: k_buecher
+   - sheet ii48
+     https://www.gutenberg.org/ebooks/34453
+     files: k_mantel
+   - sheet ii54
+     https://www.gutenberg.org/ebooks/34453
+     files: k_pfeifer, kopf_musik
+   - sheet ii55-a
+     https://www.gutenberg.org/ebooks/34453
+     files: k_lauf, k_schlag
+   - sheet ii55-b
+     https://www.gutenberg.org/ebooks/34453
+     files: goblin, k_schwung
+   - sheet ii55-c
+     https://www.gutenberg.org/ebooks/34453
+     files: k_bein
+   - sheet ii87
+     https://www.gutenberg.org/ebooks/34453
+     files: rabe
+   - sheet ii92
+     https://www.gutenberg.org/ebooks/34453
+     files: hund
+   - sheet ii97
+     https://www.gutenberg.org/ebooks/34453
+     files: kopf_gasthaus, kopf_hof, schenke
+   - sheet ii99-a
+     https://www.gutenberg.org/ebooks/34453
+     files: kopf_post
+   - sheet ii99-b
+     https://www.gutenberg.org/ebooks/34453
+     files: k_gruss
+
+   John Dickson Batten (1860-1932), More English Fairy Tales, ed. Joseph Jacobs, 1894 (Nutt, London)
+   - sheet illus031
+     https://www.gutenberg.org/ebooks/14241
+     files: eichel
+   - sheet illus077
+     https://www.gutenberg.org/ebooks/14241
+     files: k_feder, kopf_feder
+   - sheet illus140_2
+     https://www.gutenberg.org/ebooks/14241
+     files: k_haufen
+   - sheet illus146_2
+     https://www.gutenberg.org/ebooks/14241
+     files: k_ball
+   - sheet illus146_3
+     https://www.gutenberg.org/ebooks/14241
+     files: kobold
+   - sheet illus147
+     https://www.gutenberg.org/ebooks/14241
+     files: k_ducken
+   - sheet illus153
+     https://www.gutenberg.org/ebooks/14241
+     files: k_topf, kopf_kraeuter
+   - sheet illus176
+     https://www.gutenberg.org/ebooks/14241
+     files: kopf_schafe
+   - sheet illus185
+     https://www.gutenberg.org/ebooks/14241
+     files: katze
+   - sheet illus198
+     https://www.gutenberg.org/ebooks/14241
+     files: maus
+
+   Otto Ubbelohde (1867-1922), Aus schöner alter Zeit. 12 Federzeichnungen (Elwert, Marburg), 1919
+   - Auf der Biedenkopfer Landstraße
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_Marburg_Auf_der_Biedenkopfer_Landstra%C3%9Fe.jpg
+     files: strasse
+   - Der Hessenstein
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_Marburg_Der_Hessenstein.jpg
+     files: titel
+   - Die Wehrdaer Mühle
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_Marburg_Die_Wehrdaer_M%C3%BChle.jpg
+     files: muehle
+
+   Otto Ubbelohde (1867-1922), Grimm: Kinder- und Hausmärchen (Turm-Verlag, Leipzig), 1907 to 1909
+   - Bruder Lustig 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Bruder_Lustig_2.jpg
+     files: k_stab
+   - Das Bürle 3
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_B%C3%BCrle_3.jpg
+     files: kopf_hirte
+   - Das Hausgesinde
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_Hausgesinde.jpg
+     files: k_sack
+   - Das Lumpengesindel 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_Lumpengesindel_2.jpg
+     files: k_laterne
+   - Das Waldhaus
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_Waldhaus.jpg
+     files: haus_garten
+   - Das Waldhaus 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_Waldhaus_2.jpg
+     files: ich_lese
+   - Das blaue Licht
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_blaue_Licht.jpg
+     files: brunnen
+   - Das junggeglühte Männlein
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_junggegl%C3%BChte_M%C3%A4nnlein.jpg
+     files: kopf_schmied
+   - Das kluge Gretel 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_kluge_Gretel_2.jpg
+     files: kopf_laden
+   - Das tapfere Schneiderlein
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_tapfere_Schneiderlein.jpg
+     files: kopf_weber
+   - Daumerlings Wanderschaft
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Daumerlings_Wanderschaft.jpg
+     files: dorfblick
+   - Daumesdick
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Daumesdick.jpg
+     files: k_stern
+   - Der Eisenhans
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Eisenhans.jpg
+     files: torblick
+   - Der Froschkönig oder der eiserne Heinrich 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_2.jpg
+     files: burgweg
+   - Der Grabhügel 3
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Grabh%C3%BCgel_3.jpg
+     files: kopf_bursche, kopf_pfeife
+   - Der Hase und der Igel
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Hase_und_der_Igel.jpg
+     files: igel
+   - Der Meisterdieb 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Meisterdieb_2.jpg
+     files: kopf_tuch
+   - Der Nagel
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Nagel.jpg
+     files: kopf_schild
+   - Der Räuberbräutigam
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_R%C3%A4uberbr%C3%A4utigam.jpg
+     files: haus_wald
+   - Der Stiefel von Büffelleder
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Stiefel_von_B%C3%BCffelleder.jpg
+     files: rast
+   - Der Stiefel von Büffelleder 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Stiefel_von_B%C3%BCffelleder_2.jpg
+     files: stadt
+   - Der Trommler
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Trommler.jpg
+     files: k_trommel
+   - Der Zaunkönig 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Zaunk%C3%B6nig_2.jpg
+     files: eule
+   - Der Zaunkönig und der Bär
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Zaunk%C3%B6nig_und_der_B%C3%A4r.jpg
+     files: k_baer
+   - Der alte Großvater und der Enkel
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_alte_Gro%C3%9Fvater_und_der_Enkel.jpg
+     files: kopf_alt
+   - Der arme Müllerbursch und das Kätzchen
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_arme_M%C3%BCllerbursch_und_das_K%C3%A4tzchen.jpg
+     files: musik
+   - Der gelernte Jäger
+     https://commons.wikimedia.org/wiki/File:Otto-Ubbelohde_Der_gelernte_J%C3%A4ger.jpg
+     files: turm
+   - Der gescheite Hans
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_gescheite_Hans.jpg
+     files: ich_pelz
+   - Der gute Handel 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_gute_Handel_2.jpg
+     files: ich_glatt, ich_krause, ich_zopf
+   - Der junge Riese
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_junge_Riese.jpg
+     files: ich_riese
+   - Der wunderliche Spielmann
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_wunderliche_Spielmann.jpg
+     files: spielmann
+   - Des Teufels rußiger Bruder
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Des_Teufels_ru%C3%9Figer_Bruder.jpg
+     files: schmiede
+   - Die Alte im Wald 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Alte_im_Wald_2.jpg
+     files: kopf_karte
+   - Die Brautschau
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Brautschau.jpg
+     files: marktfrauen
+   - Die Brosamen auf dem Tisch
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Brosamen_auf_dem_Tisch.jpg
+     files: huehner
+   - Die Nixe im Teich 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Nixe_im_Teich_2.jpg
+     files: felsen
+   - Die Rabe 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Rabe_2.jpg
+     files: k_nessel
+   - Die Rübe
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_R%C3%BCbe.jpg
+     files: marktplatz
+   - Die Schlickerlinge
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Schlickerlinge.jpg
+     files: kopf_kranz
+   - Die Schlickerlinge 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Schlickerlinge_2.jpg
+     files: ich_bursche, ich_kranz1, ich_kranz2
+   - Die Scholle
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Scholle.jpg
+     files: k_fische
+   - Die Wassernixe
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Wassernixe.jpg
+     files: ich_junge
+   - Die Wichtelmänner
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Wichtelm%C3%A4nner.jpg
+     files: laden
+   - Die alte Bettelfrau
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_alte_Bettelfrau.jpg
+     files: kopf_ofen
+   - Die drei Handwerksburschen
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_drei_Handwerksburschen.jpg
+     files: gasthaus
+   - Die faule Spinnerin
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_faule_Spinnerin.jpg
+     files: kopf_wald
+   - Die hagere Liese
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_hagere_Liese.jpg
+     files: ich_bande
+   - Die klugen Leute
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_klugen_Leute.jpg
+     files: dorfplatz
+   - Die weiße Schlange 3
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_wei%C3%9Fe_Schlange_3.jpg
+     files: k_schlaf
+   - Doktor Allwissend
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Doktor_Allwissend.jpg
+     files: kopf_wirt
+   - Hans heiratet
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Hans_heiratet.jpg
+     files: kopf_baecker
+   - Hans im Glück
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Hans_im_Gl%C3%BCck.jpg
+     files: ich_reiter
+   - Hänsel und Gretel 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_H%C3%A4nsel_und_Gretel_2.jpg
+     files: haus_baum
+   - Häsichenbraut
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_H%C3%A4sichenbraut.jpg
+     files: stroh
+   - Jorinde und Joringel 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Jorinde_und_Joringel_2.jpg
+     files: fernsicht
+   - Märchen von der Unke
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_M%C3%A4rchen_von_der_Unke.jpg
+     files: kopf_mond
+   - Schneeweißchen und Rosenrot 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Schneewei%C3%9Fchen_und_Rosenrot_2.jpg
+     files: k_baerenritt
+   - Schneeweißchen und Rosenrot 4
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Schneewei%C3%9Fchen_und_Rosenrot_4.jpg
+     files: kopf_fenster
+   - Tischchen deck dich, Goldesel und Knüppel aus dem Sack 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Tischchen_deck_dich,_Goldesel_und_Kn%C3%BCppel_aus_dem_Sack_2.jpg
+     files: tafel
+   - Von dem Fischer un syner Fru
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Von_dem_Fischer_un_syner_Fru.jpg
+     files: kopf_fischer
+
+Algorithms (no third-party code copied)
+=======================================
+
+core/rng.js uses the public-domain algorithms sfc32 (Chris Doty-Humphrey,
+PractRand), splitmix32 and the MurmurHash3 mixing steps (Austin Appleby),
+written out in the project's own code. core/seal.js uses a CRC-15 check.
+
+Development tools (not shipped, only in package.json devDependencies)
+=====================================================================
+
+- terser (BSD-2-Clause) - minifies JavaScript for tools/build-play
+- acorn (MIT) - checks in tests/ that the JavaScript is ES2015
+- jsQR (Apache-2.0) - reads the game's own QR codes back in tests/, to
+  check them with a decoder that was not written for this game
+- their dependencies: @jridgewell/* (MIT), buffer-from (MIT),
+  commander (MIT), source-map (BSD-3-Clause), source-map-support (MIT)
+- fontTools (MIT), Python, only for tools/wordmark.py and
+  tools/make-logos.py
+- Playwright and Chromium (Apache-2.0 / BSD), pre-installed, only for
+  the browser tests and screenshots
