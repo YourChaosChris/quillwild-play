@@ -44,10 +44,32 @@ Third-party files shipped with the game
 5. Book drawings of about 1900 (public domain)
    All pictures in assets/bild/ are cut out of the sheets below. The artists
    died more than 70 years ago and the books appeared before 1931, so the
-   drawings are in the public domain in the EU and in the USA. No text, name
-   or title of the books is used in the game. Changes: paper tone and specks
+   drawings are in the public domain in the EU and in the USA. No text and no
+   figure of the books is used in the game. The page "Leaves" of the travel
+   book names artist, book, year, publisher and sheet of every drawing found,
+   as they are listed here (core/blatt-liste.js, made by tools/blaetter.js).
+   Changes: paper tone and specks
    removed, cut out, scaled, reduced to black (tools/bilder.py); no picture
    AI. Files: assets/bild/g/ (phones), assets/bild/s/ (e-readers).
+
+   Sources of the short lives of the artists (i18n/*-tales.js, artist.*):
+   * Arthur Rackham: https://illustrationhistory.org/artists/arthur-rackham ,
+     https://exhibits.tulane.edu/exhibit/canvases/arthur-rackham-1867-1939/
+   * Howard Pyle: https://en.wikipedia.org/wiki/Howard_Pyle ,
+     https://exhibitions.lib.udel.edu/drawing-connections/home/howard-pyle-and-his-legacy/
+   * John Dickson Batten: https://en.wikipedia.org/wiki/John_D._Batten ,
+     https://www.oldbookillustrations.com/artists/batten-john-dickson/
+   * Otto Ubbelohde: https://en.wikipedia.org/wiki/Otto_Ubbelohde ,
+     https://de.wikipedia.org/wiki/Otto_Ubbelohde (house and museum),
+     https://www.uni-marburg.de/de/fotomarburg/forschung/laufende/otto-ubbelohde
+   * Henry Justice Ford: https://en.wikipedia.org/wiki/Henry_Justice_Ford
+   * Hector Giacomelli: https://en.wikipedia.org/wiki/Hector_Giacomelli ,
+     https://fr.wikipedia.org/wiki/Hector_Giacomelli
+   * Charles Robinson: https://en.wikipedia.org/wiki/Charles_Robinson_(illustrator)
+   * Randolph Caldecott: https://en.wikipedia.org/wiki/Randolph_Caldecott
+   * Kate Greenaway: https://en.wikipedia.org/wiki/Kate_Greenaway
+   * Ernst Haeckel: https://en.wikipedia.org/wiki/Ernst_Haeckel ,
+     https://en.wikipedia.org/wiki/Kunstformen_der_Natur
 
    Arthur Rackham (1867-1939), Aesop's Fables, translated by V. S. Vernon Jones, 1912 (Heinemann, London)
    - sheet 128
@@ -68,10 +90,77 @@ Third-party files shipped with the game
      https://www.gutenberg.org/ebooks/63383
      files: k_kiesel
 
+   Arthur Rackham (1867-1939), The Sleeping Beauty, told by C. S. Evans, 1920 (Heinemann, London)
+   - sheet i055
+     https://www.gutenberg.org/ebooks/25451
+     files: k_wand
+   - sheet i083 (altered: the red cloak left out)
+     https://www.gutenberg.org/ebooks/25451
+     files: k_dornen
+   - sheet i101, two figures at the bottom
+     https://www.gutenberg.org/ebooks/25451
+     files: k_pfeffer
+
+   Howard Pyle (1853-1911), The Story of the Champions of the Round Table, 1905 (Scribner, New York)
+   - sheet 018, knight on the right
+     https://www.gutenberg.org/ebooks/10745
+     files: k_schildstoss
+   - sheet 018, knight on the left
+     https://www.gutenberg.org/ebooks/10745
+     files: k_schildhoch
+
+   Charles Robinson (1870-1937), A Child's Garden of Verses, by Robert Louis Stevenson, 1895 (John Lane, London)
+   - sheet img115
+     https://www.gutenberg.org/ebooks/25610
+     files: k_sonne
+
+   Randolph Caldecott (1846-1886), The House that Jack Built, 1878 (Routledge, London)
+   - sheet i-067 (from R. Caldecott's First Collection of Pictures and Songs, Warne; colours left out)
+     https://www.gutenberg.org/ebooks/20777
+     files: k_saemann
+
+   Kate Greenaway (1846-1901), Kate Greenaway, by M. H. Spielmann and G. S. Layard, 1905 (A. and C. Black, London)
+   - sheet ill-398
+     https://www.gutenberg.org/ebooks/49041
+     files: k_brief, k_brief2
+
+   Henry Justice Ford (1860-1941), The Olive Fairy Book, ed. Andrew Lang, 1907 (Longmans, Green, London)
+   - sheet ofb54 (altered: one figure and the star cut out, the star moved in front of the hand, white lines turned to black)
+     https://www.gutenberg.org/ebooks/27826
+     files: irrlicht
+   - sheet ofb54, second figure (altered: the star moved in front of the hand, white lines turned to black)
+     https://www.gutenberg.org/ebooks/27826
+     files: irrlicht_fluegel
+
+   Hector Giacomelli (1822-1904), The Insect, by Jules Michelet, 1875 (Nelson, London); wood engravings by Fortuné Méaulle (died 1901 or 1916)
+   - sheet p. 183
+     https://www.gutenberg.org/ebooks/44287
+     files: falter
+   - sheet p. 191
+     https://www.gutenberg.org/ebooks/44287
+     files: gluehkaefer
+   - sheet p. 207
+     https://www.gutenberg.org/ebooks/44287
+     files: kaefer
+
+   Ernst Haeckel (1834-1919), Kunstformen der Natur, 1904 (Bibliographisches Institut, Leipzig and Vienna); lithograph by Adolf Giltsch (1852-1911)
+   - plate 67, figure 1
+     https://commons.wikimedia.org/wiki/File:Haeckel_Chiroptera.jpg
+     files: fledermaus
+   - plate 67, figure 15
+     https://commons.wikimedia.org/wiki/File:Haeckel_Chiroptera.jpg
+     files: fledermaus_kopf
+   - plate 55, two shells
+     https://commons.wikimedia.org/wiki/File:Haeckel_Acephala.jpg
+     files: muschel_zahn, muschel_stachel
+
    John Dickson Batten (1860-1932), Europa's Fairy Book, ed. Joseph Jacobs, 1916 (Putnam, New York and London)
    - sheet image_001
      https://www.gutenberg.org/ebooks/26019
      files: kopf_lied
+   - sheet image_002
+     https://www.gutenberg.org/ebooks/26019
+     files: wache
    - sheet image_008
      https://www.gutenberg.org/ebooks/26019
      files: k_wasser
@@ -87,6 +176,9 @@ Third-party files shipped with the game
    - sheet image_024
      https://www.gutenberg.org/ebooks/26019
      files: katzenbett
+   - sheet image_031 (part of it)
+     https://www.gutenberg.org/ebooks/26019
+     files: stroh_hut
    - sheet image_032
      https://www.gutenberg.org/ebooks/26019
      files: k_kraut, kopf_beet
@@ -99,8 +191,17 @@ Third-party files shipped with the game
    - sheet image_037
      https://www.gutenberg.org/ebooks/26019
      files: riese
+   - sheet image_045 (altered: a face and leaves of this sheet put together anew)
+     https://www.gutenberg.org/ebooks/26019
+     files: farnling
 
    John Dickson Batten (1860-1932), More Celtic Fairy Tales, ed. Joseph Jacobs, 1895 (Putnam, New York; first edition Nutt, London 1894)
+   - sheet p. 55 (Hurling)
+     https://archive.org/details/morecelticfairyt00jaco
+     files: goblin_ball
+   - sheet p. 156 (altered: the figure taken out of an initial)
+     https://archive.org/details/morecelticfairyt00jaco
+     files: wicht_tanz
    - sheet ii125
      https://www.gutenberg.org/ebooks/34453
      files: fuchs
@@ -110,6 +211,9 @@ Third-party files shipped with the game
    - sheet ii156
      https://www.gutenberg.org/ebooks/34453
      files: reigen
+   - sheet ii217
+     https://www.gutenberg.org/ebooks/34453
+     files: wicht
    - sheet ii218
      https://www.gutenberg.org/ebooks/34453
      files: k_buecher
@@ -128,6 +232,9 @@ Third-party files shipped with the game
    - sheet ii55-c
      https://www.gutenberg.org/ebooks/34453
      files: k_bein
+   - sheet ii73
+     https://www.gutenberg.org/ebooks/34453
+     files: molch
    - sheet ii87
      https://www.gutenberg.org/ebooks/34453
      files: rabe
@@ -145,12 +252,21 @@ Third-party files shipped with the game
      files: k_gruss
 
    John Dickson Batten (1860-1932), More English Fairy Tales, ed. Joseph Jacobs, 1894 (Nutt, London)
+   - sheet illus002
+     https://www.gutenberg.org/ebooks/14241
+     files: schwarz
    - sheet illus031
      https://www.gutenberg.org/ebooks/14241
      files: eichel
    - sheet illus077
      https://www.gutenberg.org/ebooks/14241
      files: k_feder, kopf_feder
+   - sheet illus100
+     https://www.gutenberg.org/ebooks/14241
+     files: moor_gestalt
+   - sheet illus140_1
+     https://www.gutenberg.org/ebooks/14241
+     files: kobold_rennt
    - sheet illus140_2
      https://www.gutenberg.org/ebooks/14241
      files: k_haufen
@@ -166,6 +282,9 @@ Third-party files shipped with the game
    - sheet illus153
      https://www.gutenberg.org/ebooks/14241
      files: k_topf, kopf_kraeuter
+   - sheet illus217 (one fox out of a family)
+     https://www.gutenberg.org/ebooks/14241
+     files: fuchs_sitzt
    - sheet illus176
      https://www.gutenberg.org/ebooks/14241
      files: kopf_schafe
@@ -194,6 +313,9 @@ Third-party files shipped with the game
    - Das Bürle 3
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_B%C3%BCrle_3.jpg
      files: kopf_hirte
+   - Das Dietmarsische Lügenmärchen
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_Dietmarsische_L%C3%BCgenm%C3%A4rchen.jpg
+     files: krebs
    - Das Hausgesinde
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_Hausgesinde.jpg
      files: k_sack
@@ -254,6 +376,9 @@ Third-party files shipped with the game
    - Der Trommler
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Trommler.jpg
      files: k_trommel
+   - Der Zaunkönig
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Zaunk%C3%B6nig.jpg
+     files: adler
    - Der Zaunkönig 2
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_Zaunk%C3%B6nig_2.jpg
      files: eule
@@ -293,6 +418,9 @@ Third-party files shipped with the game
    - Die Brosamen auf dem Tisch
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Brosamen_auf_dem_Tisch.jpg
      files: huehner
+   - Die Kristallkugel 3
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Kristallkugel_3.jpg
+     files: moewe
    - Die Nixe im Teich 2
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Nixe_im_Teich_2.jpg
      files: felsen
@@ -335,6 +463,9 @@ Third-party files shipped with the game
    - Die weiße Schlange 3
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_wei%C3%9Fe_Schlange_3.jpg
      files: k_schlaf
+   - Die zwölf Jäger
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_zw%C3%B6lf_J%C3%A4ger.jpg
+     files: leuchtturm
    - Doktor Allwissend
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Doktor_Allwissend.jpg
      files: kopf_wirt
