@@ -125,6 +125,9 @@ Third-party files shipped with the game
      files: k_brief, k_brief2
 
    Henry Justice Ford (1860-1941), The Olive Fairy Book, ed. Andrew Lang, 1907 (Longmans, Green, London)
+   - sheet ofb25
+     https://www.gutenberg.org/ebooks/27826
+     files: kopf_spinnrad
    - sheet ofb54 (altered: one figure and the star cut out, the star moved in front of the hand, white lines turned to black)
      https://www.gutenberg.org/ebooks/27826
      files: irrlicht
@@ -196,6 +199,15 @@ Third-party files shipped with the game
      files: farnling
 
    John Dickson Batten (1860-1932), More Celtic Fairy Tales, ed. Joseph Jacobs, 1895 (Putnam, New York; first edition Nutt, London 1894)
+   - sheet ii165
+     https://www.gutenberg.org/ebooks/34453
+     files: hoehle
+   - sheet ii01
+     https://www.gutenberg.org/ebooks/34453
+     files: kopf_ausblick
+   - sheet p. 16 (Hag in the Treasure Cave)
+     https://archive.org/details/morecelticfairyt00jaco
+     files: kopf_kapuze
    - sheet p. 55 (Hurling)
      https://archive.org/details/morecelticfairyt00jaco
      files: goblin_ball
@@ -252,6 +264,9 @@ Third-party files shipped with the game
      files: k_gruss
 
    John Dickson Batten (1860-1932), More English Fairy Tales, ed. Joseph Jacobs, 1894 (Nutt, London)
+   - sheet illus016_lg
+     https://www.gutenberg.org/ebooks/14241
+     files: kopf_floete
    - sheet illus002
      https://www.gutenberg.org/ebooks/14241
      files: schwarz
@@ -307,6 +322,15 @@ Third-party files shipped with the game
      files: muehle
 
    Otto Ubbelohde (1867-1922), Grimm: Kinder- und Hausmärchen (Turm-Verlag, Leipzig), 1907 to 1909
+   - Der gute Handel
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_gute_Handel.jpg
+     files: kopf_stock
+   - Der Bärenhäuter
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Der_B%C3%A4renh%C3%A4uter.jpg
+     files: kopf_mantel
+   - Die klugen Leute 2
+     https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_klugen_Leute_2.jpg
+     files: kopf_wandrer
    - Bruder Lustig 2
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Bruder_Lustig_2.jpg
      files: k_stab
@@ -318,7 +342,7 @@ Third-party files shipped with the game
      files: krebs
    - Das Hausgesinde
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_Hausgesinde.jpg
-     files: k_sack
+     files: k_sack, kopf_magd
    - Das Lumpengesindel 2
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Das_Lumpengesindel_2.jpg
      files: k_laterne
@@ -441,10 +465,10 @@ Third-party files shipped with the game
      files: k_fische
    - Die Wassernixe
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Wassernixe.jpg
-     files: ich_junge
+     files: ich_junge, kopf_haube
    - Die Wichtelmänner
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_Wichtelm%C3%A4nner.jpg
-     files: laden
+     files: laden, werkstatt
    - Die alte Bettelfrau
      https://commons.wikimedia.org/wiki/File:Otto_Ubbelohde_-_Die_alte_Bettelfrau.jpg
      files: kopf_ofen
